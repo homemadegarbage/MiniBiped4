@@ -17,6 +17,12 @@ See the [3D printing and assembly guide](../3DP-STL) for mechanical assembly and
 
 Left and right refer to the robot's own sides.
 
+> [!WARNING]
+> Uploading this Arduino sketch will overwrite the original Mini Pupper 4 firmware.
+> The official Mini Pupper 4 app will no longer work with this custom firmware.
+> Currently, a method to restore the original firmware has not been confirmed.
+> Please proceed at your own risk.
+
 ## Arduino Setup
 
 Use the following development environment:
