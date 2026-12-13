@@ -34,6 +34,12 @@ Set all motor angles to 0° when assembling the legs. In this position, the thig
 | :---: | :---: |
 | <img src="images/front.webp" alt="Front view" width="400"> | <img src="images/side.webp" alt="Side view showing leg geometry" width="400"> |
 
+### Anti-Slip Foot Pads
+
+Attach a non-slip sheet to the sole of each foot to improve traction and prevent slipping during walking.
+
+<img src="images/滑り止め.jpg" alt="Anti-slip foot pads" width="500">
+
 ## Motor Connections
 
 Connect the motors to the control board as follows. Left and right refer to the robot's own left and right sides.
