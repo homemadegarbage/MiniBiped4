@@ -1,0 +1,255 @@
+<mujoco model="robo1">
+  <compiler angle="radian" meshdir="assets" autolimits="true"/>
+
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="implicitfast"/>
+  <asset>
+    <!-- 10 m floor / 200 repeats = 0.05 m (5 cm) grid spacing. -->
+    <texture name="floor_grid_texture" type="2d" builtin="checker" mark="edge"
+             width="64" height="64"
+             rgb1="0.72 0.76 0.80" rgb2="0.72 0.76 0.80"
+             markrgb="0.25 0.29 0.33"/>
+    <material name="floor_grid_material" texture="floor_grid_texture"
+              texrepeat="200 200" reflectance="0"/>
+
+    <mesh name="board" file="board.stl"/>
+    <mesh name="body2" file="body2.stl"/>
+    <mesh name="body1" file="body1.stl"/>
+    <mesh name="bat" file="bat.stl"/>
+
+    <mesh name="MD-300-150-L" file="MD-300-150-L.stl"/>
+    <mesh name="thigh-L" file="thigh-L.stl"/>
+    <mesh name="horn-L" file="horn-L.stl"/>
+    <mesh name="arm1-L" file="arm1-L.stl"/>
+    <mesh name="arm4-L" file="arm4-L.stl"/>
+    <mesh name="thighBar-L" file="thighBar-L.stl"/>
+    <mesh name="arm2-1-L" file="arm2-1-L.stl"/>
+    <mesh name="arm2-2-L" file="arm2-2-L.stl"/>
+    <mesh name="arm3-L" file="arm3-L.stl"/>
+    <mesh name="kneeBar-L" file="kneeBar-L.stl"/>
+    <mesh name="foot-L" file="foot-L.stl"/>
+
+    <mesh name="MD-300-150-R" file="MD-300-150-R.stl"/>
+    <mesh name="thigh-R" file="thigh-R.stl"/>
+    <mesh name="horn-R" file="horn-R.stl"/>
+    <mesh name="arm1-R" file="arm1-R.stl"/>
+    <mesh name="arm4-R" file="arm4-R.stl"/>
+    <mesh name="thighBar-R" file="thighBar-R.stl"/>
+    <mesh name="arm2-1-R" file="arm2-1-R.stl"/>
+    <mesh name="arm2-2-R" file="arm2-2-R.stl"/>
+    <mesh name="arm3-R" file="arm3-R.stl"/>
+    <mesh name="kneeBar-R" file="kneeBar-R.stl"/>
+    <mesh name="foot-R" file="foot-R.stl"/>
+  </asset>
+
+  <default>
+    <!-- All mesh vertices are authored in mm; convert to meters. -->
+    <mesh scale="0.001 0.001 0.001"/>
+    <!-- CAD links overlap at pins: collide with the floor, not each other. -->
+    <geom contype="1" conaffinity="2"/>
+
+    <default class="MD300150">
+      <joint type="hinge" damping="0.03810" armature="0.0002" frictionloss="0.003"/>
+      <position ctrllimited="true" forcelimited="true" forcerange="-0.8 0.8" kp="8.0" kv="0.05"/>
+    </default>
+
+  </default>
+
+  <worldbody>
+    <light name="light1" pos="0 0 3" dir="1 0 -1" directional="true"/>
+
+    <body name="board" pos="0 0 0">
+      <joint type="free"/>
+      <inertial pos="4.260000002e-7 0 0.1213769222" mass="0.012" fullinertia="4.022567679e-6 9.616684165e-7 4.972571440e-6 0 0 0"/>
+      <geom type="mesh" mesh="board" rgba="0.0 0.569 0.0 1"/>
+
+      <body name="body1" pos="0 0 0">
+        <inertial pos="-0.02924789354 0 0.08803050538" mass="0.011" fullinertia="3.818575972e-6 3.629408290e-6 5.393372184e-6 0 3.694017210e-7 0"/>
+        <geom type="mesh" mesh="body1" rgba="0.9 0.9 0.0 1"/>
+        <site name="b1L_a" pos="-0.042299574 -0.033775000 0.084689574"  size="0.002" rgba="1 0 0 1"/>
+        <site name="b1R_a" pos="-0.042299574 0.033775000 0.084689574" size="0.002" rgba="1 0 0 1"/>
+      </body>
+
+      <body name="body2" pos="0 0 0">
+        <inertial pos="0.008382597560 0 0.1022767750" mass="0.013" fullinertia="7.463493600e-6 3.470116771e-6 5.942035409e-6 0 8.886501431e-7 0"/>
+        <geom type="mesh" mesh="body2" rgba="0.9 0.9 0.0 1"/>
+
+        <body name="bat" pos="0 0 0">
+          <inertial pos="0.023000426 0 0.098689574" mass="0.037" fullinertia="1.244433333e-5 3.379333333e-6 1.027366667e-5 0 0 0"/>
+          <geom type="mesh" mesh="bat" rgba="0.9 0.0 0.0 1"/>
+        </body>
+      </body>
+
+      <body name="MD-300-150-L" pos="0 0 0">
+        <joint name="servoL1_joint" class="MD300150" axis="-1 0 0" pos="-0.035199574 -0.033775000 0.084689574"/>
+        <inertial pos="-0.009129901594 -0.02885847867 0.084689574" mass="0.066" fullinertia="1.222758532e-5 1.304386201e-5 1.240621072e-5 -1.374916667e-7 0 0"/>
+        <geom type="mesh" mesh="MD-300-150-L" rgba="0.3 0.3 0.3 1"/>
+
+        <body name="thigh-L" pos="0 0 0">
+          <joint name="servoL2_joint" class="MD300150" axis="0 1 0" pos="-0.009114487 -0.047550000 0.084704487"/>
+          <inertial pos="-0.01955943948 -0.04669999995 0.07216323236" mass="0.002" fullinertia="3.757495856e-7 7.236016380e-7 3.488153859e-7 0 -2.982004264e-7 0"/>
+          <geom type="mesh" mesh="thigh-L" rgba="0.6 0.6 0.6 1"/>
+
+          <body name="arm3-L" pos="0 0 0">
+            <joint type="hinge" pos="-0.044475046 -0.041850000 0.049354379" axis="0 1 0"/>
+            <inertial pos="-0.06057861500 -0.04423023599 0.04935437859" mass="0.001" fullinertia="1.095712755e-8 1.337484380e-7 1.295795547e-7 -5.310538106e-9 0 0"/>
+            <geom type="mesh" mesh="arm3-L" rgba="0.9 0.9 0.0 1"/>
+            <site name="b2L_a" pos="-0.074545046 -0.052550000 0.049354379"  size="0.002" rgba="1 0 0 1"/>
+
+            <body name="arm2-1-L" pos="0 0 0">
+              <joint type="hinge" pos="-0.0745450 -0.0418500 0.0493544" axis="0 1 0"/>
+              <inertial pos="-0.05688418426 -0.0398500001 0.03169351730" mass="0.003" fullinertia="4.069630244e-7 8.059260488e-7 4.069630244e-7 0 3.774650544e-7 0"/>
+              <geom type="mesh" mesh="arm2-1-L" rgba="0.9 0.9 0.0 1"/>
+
+              <body name="foot-L" pos="0 0 0">
+                <joint type="hinge" pos="-0.0391897 -0.0418500 0.0139990" axis="0 1 0"/>
+                <inertial pos="-0.02415470649 -0.0447000001 0.006401150393" mass="0.006" fullinertia="2.398781159e-7 2.324150174e-6 2.278234544e-6 0 0 0"/>
+                <geom type="mesh" mesh="foot-L" rgba="0.9 0.9 0.0 1"/>
+                <site name="b4L_a" pos="-0.0091197 -0.0475500 0.0139990"  size="0.002" rgba="1 0 0 1"/>
+              </body>
+            </body>
+          </body>
+
+          <body name="arm2-2-L" pos="0 0 0">
+            <joint type="hinge" pos="-0.044475046 -0.041850000 0.049354379" axis="0 1 0"/>
+            <inertial pos="-0.02681418426 -0.0495500001 0.03169351730" mass="0.003" fullinertia="4.069630244e-7 8.059260488e-7 4.069630244e-7 0 3.774650544e-7 0"/>
+            <geom type="mesh" mesh="arm2-2-L" rgba="0.9 0.9 0.0 1"/>
+            <site name="b3L_a" pos="-0.0232123 -0.0515500 0.0280917"  size="0.002" rgba="1 0 0 1"/>
+            <site name="b4L_b" pos="-0.0091197 -0.0475500 0.0139990"  size="0.002" rgba="1 0 0 1"/>
+          </body>
+        </body>
+
+        <body name="horn-L" pos="0 0 0">
+          <joint name="servoL3_joint" class="MD300150" axis="0 1 0" pos="-0.009099574 -0.046800000 0.084689574"/>
+          <inertial pos="-0.007615675809 -0.05074007713 0.08320710221" mass="0.001" fullinertia="1.135739460e-8 1.845043651e-8 1.136655387e-8 1.221670483e-9 4.761584679e-9 -1.220496037e-9"/>
+          <geom type="mesh" mesh="horn-L" rgba="0.6 0.6 0.6 1"/>
+
+          <body name="arm1-L" pos="0 0 0">
+            <inertial pos="0.001565822296 -0.0545999999 0.07402414045" mass="0.001" fullinertia="6.542093731e-8 1.281755811e-7 6.542131051e-8 0 5.602773961e-8 0"/>
+            <geom type="mesh" mesh="arm1-L" rgba="0.9 0.9 0.0 1"/>
+
+            <body name="arm4-L" pos="0 0 0">
+              <joint type="hinge" pos="-0.009099574 -0.056600000 0.084689574" axis="0 -1 0"/>
+              <inertial pos="-0.03183171365 -0.05135183333 0.08468957314" mass="0.003" fullinertia="2.293477804e-7 4.530808501e-7 6.315879625e-7 2.258079825e-7 4.792224903e-14 -2.843986731e-14"/>
+              <geom type="mesh" mesh="arm4-L" rgba="0.9 0.9 0.0 1"/>
+              <site name="b1L_b" pos="-0.042299574 -0.033775000 0.084689574" size="0.002" rgba="1 0 0 1"/>
+
+              <body name="thighBar-L" pos="0 0 0">
+                <joint type="hinge" pos="-0.039200005 -0.054550002 0.084689572" axis="0 1 0"/>
+                <inertial pos="-0.05686917091 -0.05334992743 0.06700340388" mass="0.001" fullinertia="1.823272181e-7 3.638403516e-7 1.819827572e-7 -8.673913586e-18 -1.790708656e-7 0"/>
+                <geom type="mesh" mesh="thighBar-L" rgba="0.6 0.6 0.6 1"/>
+                <site name="b2L_b" pos="-0.074545046 -0.052550000 0.049354379"  size="0.002" rgba="1 0 0 1"/>
+              </body>
+            </body>
+
+            <body name="kneeBar-L" pos="0 0 0">
+              <joint type="hinge" pos="0.0121631 -0.0526000 0.0634269" axis="0 1 0"/>
+              <inertial pos="-0.005506038593 -0.05249992555 0.04574070536" mass="0.001" fullinertia="1.823272181e-7 3.638403516e-7 1.819827572e-7 -8.673874357e-18 -1.790708656e-7 0"/>
+              <geom type="mesh" mesh="kneeBar-L" rgba="0.6 0.6 0.6 1"/>
+              <site name="b3L_b" pos="-0.0232123 -0.0515500 0.0280917"  size="0.002" rgba="1 0 0 1"/>
+            </body>
+          </body>
+        </body>
+
+        
+      </body>
+
+
+      <body name="MD-300-150-R" pos="0 0 0">
+        <joint name="servoR1_joint" class="MD300150" axis="-1 0 0" pos="-0.035199574 0.033775000 0.084689574"/>
+        <inertial pos="-0.009129901594 0.02885847867 0.084689574" mass="0.066" fullinertia="1.222758532e-5 1.304386201e-5 1.240621072e-5 1.374916667e-7 0 0"/>
+        <geom type="mesh" mesh="MD-300-150-R" rgba="0.3 0.3 0.3 1"/>
+
+        <body name="thigh-R" pos="0 0 0">
+          <joint name="servoR2_joint" class="MD300150" axis="0 -1 0" pos="-0.009114487 0.047550000 0.084704487"/>
+          <inertial pos="-0.01955943948 0.04669999995 0.07216323236" mass="0.002" fullinertia="3.757495856e-7 7.236016380e-7 3.488153859e-7 0 -2.982004264e-7 0"/>
+          <geom type="mesh" mesh="thigh-R" rgba="0.6 0.6 0.6 1"/>
+
+          <body name="arm3-R" pos="0 0 0">
+            <joint type="hinge" pos="-0.044475046 0.041850000 0.049354379" axis="0 1 0"/>
+            <inertial pos="-0.06057861500 0.04423023599 0.04935437859" mass="0.001" fullinertia="1.095712755e-8 1.337484380e-7 1.295795547e-7 5.310538106e-9 0 0"/>
+            <geom type="mesh" mesh="arm3-R" rgba="0.9 0.9 0.0 1"/>
+            <site name="b2R_a" pos="-0.074545046 0.052550000 0.049354379"  size="0.002" rgba="1 0 0 1"/>
+
+            <body name="arm2-1-R" pos="0 0 0">
+              <joint type="hinge" pos="-0.0745450 0.0418500 0.0493544" axis="0 1 0"/>
+              <inertial pos="-0.05688418426 0.0398500001 0.03169351730" mass="0.003" fullinertia="4.069630244e-7 8.059260488e-7 4.069630244e-7 0 3.774650544e-7 0"/>
+              <geom type="mesh" mesh="arm2-1-R" rgba="0.9 0.9 0.0 1"/>
+
+              <body name="foot-R" pos="0 0 0">
+                <joint type="hinge" pos="-0.0391897 0.0418500 0.0139990" axis="0 1 0"/>
+                <inertial pos="-0.02415470649 0.0447000001 0.006401150393" mass="0.006" fullinertia="2.398781159e-7 2.324150174e-6 2.278234544e-6 0 0 0"/>
+                <geom type="mesh" mesh="foot-R" rgba="0.9 0.9 0.0 1"/>
+                <site name="b4R_a" pos="-0.0091197 0.0475500 0.0139990" size="0.002" rgba="1 0 0 1"/>
+              </body>
+            </body>
+          </body>
+
+          <body name="arm2-2-R" pos="0 0 0">
+            <joint type="hinge" pos="-0.044475046 0.041850000 0.049354379" axis="0 1 0"/>
+            <inertial pos="-0.02681418426 0.0495500001 0.03169351730" mass="0.003" fullinertia="4.069630244e-7 8.059260488e-7 4.069630244e-7 0 3.774650544e-7 0"/>
+            <geom type="mesh" mesh="arm2-2-R" rgba="0.9 0.9 0.0 1"/>
+            <site name="b3R_a" pos="-0.0232123 0.0515500 0.0280917"  size="0.002" rgba="1 0 0 1"/>
+            <site name="b4R_b" pos="-0.0091197 0.0475500 0.0139990" size="0.002" rgba="1 0 0 1"/>
+          </body>
+        </body>
+
+        <body name="horn-R" pos="0 0 0">
+          <joint name="servoR3_joint" class="MD300150" axis="0 -1 0" pos="-0.009099574 0.046800000 0.084689574"/>
+          <inertial pos="-0.007615675809 0.05074007713 0.08320710221" mass="0.001" fullinertia="1.135739460e-8 1.845043651e-8 1.136655387e-8 -1.221670483e-9 4.761584679e-9 1.220496037e-9"/>
+          <geom type="mesh" mesh="horn-R" rgba="0.6 0.6 0.6 1"/>
+
+          <body name="arm1-R" pos="0 0 0">
+            <inertial pos="0.001565822296 0.0545999999 0.07402414045" mass="0.001" fullinertia="6.542093731e-8 1.281755811e-7 6.542131051e-8 0 5.602773961e-8 0"/>
+            <geom type="mesh" mesh="arm1-R" rgba="0.9 0.9 0.0 1"/>
+
+            <body name="arm4-R" pos="0 0 0">
+              <joint type="hinge" pos="-0.009099574 0.056600000 0.084689574" axis="0 -1 0"/>
+              <inertial pos="-0.03183171365 0.05135183333 0.08468957314" mass="0.003" fullinertia="2.293477804e-7 4.530808501e-7 6.315879625e-7 -2.258079825e-7 4.792224884e-14 2.843986714e-14"/>
+              <geom type="mesh" mesh="arm4-R" rgba="0.9 0.9 0.0 1"/>
+              <site name="b1R_b" pos="-0.042299574 0.033775000 0.084689574" size="0.002" rgba="1 0 0 1"/>
+
+              <body name="thighBar-R" pos="0 0 0">
+                <joint type="hinge" pos="-0.039200005 0.054550002 0.084689572" axis="0 1 0"/>
+                <inertial pos="-0.05686917091 0.05334992743 0.06700340388" mass="0.001" fullinertia="1.823272181e-7 3.638403516e-7 1.819827572e-7 8.673881983e-18 -1.790708656e-7 0"/>
+                <geom type="mesh" mesh="thighBar-R" rgba="0.6 0.6 0.6 1"/>
+                <site name="b2R_b" pos="-0.074545046 0.052550000 0.049354379"  size="0.002" rgba="1 0 0 1"/>
+              </body>
+            </body>
+
+            <body name="kneeBar-R" pos="0 0 0">
+              <joint type="hinge" pos="0.0121631 0.0526000 0.0634269" axis="0 1 0"/>
+              <inertial pos="-0.005506038593 0.05249992555 0.04574070536" mass="0.001" fullinertia="1.823272181e-7 3.638403516e-7 1.819827572e-7 8.673876301e-18 -1.790708656e-7 0"/>
+              <geom type="mesh" mesh="kneeBar-R" rgba="0.6 0.6 0.6 1"/>
+              <site name="b3R_b" pos="-0.0232123 0.0515500 0.0280917"  size="0.002" rgba="1 0 0 1"/>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+
+
+    <geom name="floor" type="plane" size="5 5 0.1" pos="0 0 0" material="floor_grid_material" contype="2" conaffinity="1"/>
+  </worldbody>
+
+  <equality>
+    <connect site1="b1L_a" site2="b1L_b" solref="0.001 1" solimp="1 1 0.0001"/>
+    <connect site1="b2L_a" site2="b2L_b" solref="0.001 1" solimp="1 1 0.0001"/>
+    <connect site1="b3L_a" site2="b3L_b" solref="0.001 1" solimp="1 1 0.0001"/>
+    <connect site1="b4L_a" site2="b4L_b" solref="0.001 1" solimp="1 1 0.0001"/>
+
+    <connect site1="b1R_a" site2="b1R_b" solref="0.001 1" solimp="1 1 0.0001"/>
+    <connect site1="b2R_a" site2="b2R_b" solref="0.001 1" solimp="1 1 0.0001"/>
+    <connect site1="b3R_a" site2="b3R_b" solref="0.001 1" solimp="1 1 0.0001"/>
+    <connect site1="b4R_a" site2="b4R_b" solref="0.001 1" solimp="1 1 0.0001"/>
+  </equality>
+
+  <actuator>
+    <position class="MD300150" name="servoL1_pos" joint="servoL1_joint" ctrlrange="-0.53 1.57"/>
+    <position class="MD300150" name="servoL2_pos" joint="servoL2_joint" ctrlrange="-0.78 0.53"/>
+    <position class="MD300150" name="servoL3_pos" joint="servoL3_joint" ctrlrange="-0.78 0.78"/>
+
+    <position class="MD300150" name="servoR1_pos" joint="servoR1_joint" ctrlrange="-1.57 0.53"/>
+    <position class="MD300150" name="servoR2_pos" joint="servoR2_joint" ctrlrange="-0.53 0.78"/>
+    <position class="MD300150" name="servoR3_pos" joint="servoR3_joint" ctrlrange="-0.78 0.78"/>
+  </actuator>
+</mujoco>
