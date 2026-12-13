@@ -1,0 +1,660 @@
+{
+  "pure": [
+    {
+      "mode": 0,
+      "valid": true,
+      "metrics": {
+        "valid": true,
+        "score": 14.031875304338037,
+        "cycles": 100,
+        "simulation_seconds": 60.0,
+        "distance_x_mm": -5016.857968783783,
+        "net_y_mm": -543.2371311330319,
+        "steady_speed_mm_s": -84.5753328199783,
+        "side_speed_mm_s": -8.896338683922032,
+        "min_cycle_progress_mm": -52.86998562944623,
+        "max_cycle_progress_mm": -50.13001448344845,
+        "min_cycle_clearance_mm": 15.390391413378234,
+        "max_roll_deg": 1.8461818434017667,
+        "max_pitch_deg": 2.381893677921456,
+        "final_yaw_deg": 3.1066384737813526,
+        "height_drop_mm": 2.53961542253911,
+        "max_height_change_mm": 2.53961542253911,
+        "saturation_fraction": 0.0,
+        "flight_fraction": 0.0,
+        "body_contact_frames": 0,
+        "load_weighted_support_slip_mm_s": 42.230574010021584,
+        "reference_support_slip_mm_s": 42.230574010021584,
+        "extra_support_slip_mm_s": 0.0,
+        "forward_distance_mm": 5016.857968783783,
+        "forward_speed_mm_s": 84.5753328199783,
+        "mean_cycle_forward_progress_mm": 50.16857968783783,
+        "min_cycle_forward_progress_mm": 50.13001448344845,
+        "actual_peak_deg_s_5ms": 662.5541242325448,
+        "command_peak_deg_s": 726.0000000000003,
+        "servo_speed_ok": true,
+        "pitch_mean_deg": 1.441435026583239,
+        "pitch_rms_deg": 1.53601430531628,
+        "pitch_peak_to_peak_deg": 1.6316459997580717,
+        "pitch_rate_rms_deg_s": 12.669323294979947
+      },
+      "speed_audit_1ms": {
+        "actual_peak_deg_s": 724.1379095938302,
+        "command_peak_deg_s": 726.0000000000003,
+        "actual_per_axis_deg_s": [
+          109.14058018954694,
+          723.2485417157504,
+          724.1379095938302,
+          109.82855081411108,
+          712.6920209041612,
+          715.4157646494004
+        ],
+        "command_per_axis_deg_s": [
+          106.0,
+          722.0000000000002,
+          726.0000000000003,
+          106.0,
+          711.9999999999995,
+          716.0
+        ],
+        "cycles": 100,
+        "physics_sample_ms": 1,
+        "command_sample_ms": 5
+      },
+      "max_tilt_including_startup_deg": 5.884046778143129
+    },
+    {
+      "mode": 1,
+      "valid": true,
+      "metrics": {
+        "valid": false,
+        "score": 923.0190678847019,
+        "cycles": 12,
+        "simulation_seconds": 7.199999999999999,
+        "distance_x_mm": 695.1052039759469,
+        "net_y_mm": -102.32627535945892,
+        "steady_speed_mm_s": 100.69085760175437,
+        "side_speed_mm_s": -14.302714831163408,
+        "min_cycle_progress_mm": 59.78818612435,
+        "max_cycle_progress_mm": 60.4381560844367,
+        "min_cycle_clearance_mm": 17.751589089214704,
+        "max_roll_deg": 1.9711906306014462,
+        "max_pitch_deg": 1.8316598310100114,
+        "final_yaw_deg": -5.7119198171901395,
+        "height_drop_mm": 1.9734240601395892,
+        "max_height_change_mm": 1.9734240601395892,
+        "saturation_fraction": 0.0,
+        "flight_fraction": 0.0,
+        "body_contact_frames": 0,
+        "load_weighted_support_slip_mm_s": 39.02478042563395,
+        "reference_support_slip_mm_s": 39.02478042563395,
+        "extra_support_slip_mm_s": 0.0
+      },
+      "speed_audit_1ms": {
+        "actual_peak_deg_s": 730.9764513214036,
+        "command_peak_deg_s": 731.9999999999999,
+        "actual_per_axis_deg_s": [
+          110.19582349069522,
+          722.0432237062782,
+          730.9764513214036,
+          111.9230150009564,
+          711.9389189820287,
+          721.4659770051053
+        ],
+        "command_per_axis_deg_s": [
+          106.0,
+          716.0000000000006,
+          731.9999999999999,
+          106.0,
+          706.0,
+          723.9999999999998
+        ],
+        "cycles": 12,
+        "physics_sample_ms": 1,
+        "command_sample_ms": 5
+      },
+      "max_tilt_including_startup_deg": 5.635345263458702
+    },
+    {
+      "mode": 2,
+      "valid": true,
+      "metrics": {
+        "valid": true,
+        "score": -13.330298371762627,
+        "cycles": 100,
+        "simulation_seconds": 60.0,
+        "distance_x_mm": -1.0873929099874668,
+        "net_y_mm": 5.908358762103994,
+        "steady_speed_mm_s": 0.016805864701452216,
+        "side_speed_mm_s": -0.00989479990591711,
+        "min_cycle_progress_mm": -2.3039466138457323,
+        "max_cycle_progress_mm": 2.189906542776617,
+        "min_cycle_clearance_mm": 15.353159773678728,
+        "max_roll_deg": 2.8221252630347893,
+        "max_pitch_deg": 1.717663116761652,
+        "final_yaw_deg": -97.65209804066652,
+        "height_drop_mm": 2.710648365876395,
+        "max_height_change_mm": 2.710648365876395,
+        "saturation_fraction": 0.0,
+        "flight_fraction": 0.0,
+        "body_contact_frames": 0,
+        "load_weighted_support_slip_mm_s": 27.257364147174354,
+        "reference_support_slip_mm_s": 27.257364147174354,
+        "extra_support_slip_mm_s": 0.0,
+        "direction": "right",
+        "unwrapped_yaw_deg": -1537.652098041097,
+        "mean_turn_per_cycle_deg": 15.483429187852883,
+        "min_turn_per_cycle_deg": 14.467970685267769,
+        "turn_rate_deg_s": 25.80571531308814,
+        "max_center_displacement_mm": 27.04021554880825,
+        "final_center_displacement_mm": 6.007589084018817,
+        "actual_peak_deg_s_5ms": 542.854440958399,
+        "command_peak_deg_s": 598.0,
+        "servo_speed_ok": true
+      },
+      "speed_audit_1ms": {
+        "actual_peak_deg_s": 594.177675984023,
+        "command_peak_deg_s": 598.0,
+        "actual_per_axis_deg_s": [
+          107.6530757805988,
+          572.1846495594107,
+          594.177675984023,
+          112.39567287454787,
+          529.2587526887469,
+          586.9394685577909
+        ],
+        "command_per_axis_deg_s": [
+          106.0,
+          578.0000000000002,
+          598.0,
+          106.0,
+          532.0,
+          598.0
+        ],
+        "cycles": 100,
+        "physics_sample_ms": 1,
+        "command_sample_ms": 5
+      },
+      "max_tilt_including_startup_deg": 6.0076326363242
+    },
+    {
+      "mode": 3,
+      "valid": true,
+      "metrics": {
+        "valid": true,
+        "score": -13.330257188713981,
+        "cycles": 100,
+        "simulation_seconds": 60.0,
+        "distance_x_mm": -1.087146019848221,
+        "net_y_mm": -5.909039905215468,
+        "steady_speed_mm_s": 0.016811959148071265,
+        "side_speed_mm_s": 0.009878964101729152,
+        "min_cycle_progress_mm": -2.3039464725133247,
+        "max_cycle_progress_mm": 2.189907607598081,
+        "min_cycle_clearance_mm": 15.353159597396068,
+        "max_roll_deg": 2.822125508781864,
+        "max_pitch_deg": 1.7176629998171347,
+        "final_yaw_deg": 97.65151411050856,
+        "height_drop_mm": 2.710648507298435,
+        "max_height_change_mm": 2.710648507298435,
+        "saturation_fraction": 0.0,
+        "flight_fraction": 0.0,
+        "body_contact_frames": 0,
+        "load_weighted_support_slip_mm_s": 27.257388166427734,
+        "reference_support_slip_mm_s": 27.257388166427734,
+        "extra_support_slip_mm_s": 0.0,
+        "direction": "left",
+        "unwrapped_yaw_deg": 1537.6515141100783,
+        "mean_turn_per_cycle_deg": 15.483423287598868,
+        "min_turn_per_cycle_deg": 14.467971083607138,
+        "turn_rate_deg_s": 25.805705479331447,
+        "max_center_displacement_mm": 27.040670732061308,
+        "final_center_displacement_mm": 6.008214299598564,
+        "actual_peak_deg_s_5ms": 542.8544409589598,
+        "command_peak_deg_s": 598.0,
+        "servo_speed_ok": true
+      },
+      "speed_audit_1ms": {
+        "actual_peak_deg_s": 594.1776759855182,
+        "command_peak_deg_s": 598.0,
+        "actual_per_axis_deg_s": [
+          112.39567302706715,
+          529.2587526964885,
+          586.9394685828863,
+          107.65308059109701,
+          572.1846495999374,
+          594.1776759855182
+        ],
+        "command_per_axis_deg_s": [
+          106.0,
+          532.0,
+          598.0,
+          106.0,
+          578.0000000000002,
+          598.0
+        ],
+        "cycles": 100,
+        "physics_sample_ms": 1,
+        "command_sample_ms": 5
+      },
+      "max_tilt_including_startup_deg": 6.00763274899308
+    },
+    {
+      "mode": 4,
+      "valid": true,
+      "metrics": {
+        "valid": false,
+        "score": 1009.0735153401091,
+        "cycles": 12,
+        "simulation_seconds": 7.199999999999999,
+        "distance_x_mm": 31.070409919238212,
+        "net_y_mm": 272.56875956983606,
+        "steady_speed_mm_s": 3.9881272239633994,
+        "side_speed_mm_s": 40.843385593650034,
+        "min_cycle_progress_mm": 2.174370568279763,
+        "max_cycle_progress_mm": 4.784163450439818,
+        "min_cycle_clearance_mm": 18.346150609647818,
+        "max_roll_deg": 2.6261553933537054,
+        "max_pitch_deg": 1.3105692142130854,
+        "final_yaw_deg": 2.247975790389354,
+        "height_drop_mm": 2.44938275439241,
+        "max_height_change_mm": 2.44938275439241,
+        "saturation_fraction": 0.0,
+        "flight_fraction": 0.0,
+        "body_contact_frames": 0,
+        "load_weighted_support_slip_mm_s": 17.270082811254518,
+        "reference_support_slip_mm_s": 17.270082811254518,
+        "extra_support_slip_mm_s": 0.0
+      },
+      "speed_audit_1ms": {
+        "actual_peak_deg_s": 626.0956332331452,
+        "command_peak_deg_s": 642.0000000000001,
+        "actual_per_axis_deg_s": [
+          161.50089282772058,
+          493.3623074559942,
+          626.0956332331452,
+          142.35222615275677,
+          464.08629113792534,
+          598.6024862629959
+        ],
+        "command_per_axis_deg_s": [
+          163.99999999999997,
+          513.9999999999998,
+          642.0000000000001,
+          132.00000000000006,
+          478.00000000000017,
+          606.0
+        ],
+        "cycles": 12,
+        "physics_sample_ms": 1,
+        "command_sample_ms": 5
+      },
+      "max_tilt_including_startup_deg": 4.35321433309253
+    },
+    {
+      "mode": 5,
+      "valid": true,
+      "metrics": {
+        "valid": false,
+        "score": 1006.7847972226823,
+        "cycles": 6,
+        "simulation_seconds": 7.199999999999999,
+        "distance_x_mm": 46.6191697996776,
+        "net_y_mm": -283.18425585230545,
+        "steady_speed_mm_s": 6.043572318935865,
+        "side_speed_mm_s": -41.73378398085123,
+        "min_cycle_progress_mm": 6.8025889504928045,
+        "max_cycle_progress_mm": 7.779734601438548,
+        "min_cycle_clearance_mm": 18.33106904100005,
+        "max_roll_deg": 2.692599431840168,
+        "max_pitch_deg": 1.1965504250498695,
+        "final_yaw_deg": -1.5400420298123079,
+        "height_drop_mm": 2.495297995701806,
+        "max_height_change_mm": 2.495297995701806,
+        "saturation_fraction": 0.0,
+        "flight_fraction": 0.0,
+        "body_contact_frames": 0,
+        "load_weighted_support_slip_mm_s": 16.88032017117555,
+        "reference_support_slip_mm_s": 16.88032017117555,
+        "extra_support_slip_mm_s": 0.0
+      },
+      "speed_audit_1ms": {
+        "actual_peak_deg_s": 626.0527849354048,
+        "command_peak_deg_s": 642.0000000000001,
+        "actual_per_axis_deg_s": [
+          132.73332570857804,
+          464.08275544381627,
+          598.6014030171149,
+          161.35125601804444,
+          493.36564171996497,
+          626.0527849354048
+        ],
+        "command_per_axis_deg_s": [
+          132.00000000000006,
+          478.00000000000017,
+          606.0,
+          163.99999999999997,
+          513.9999999999998,
+          642.0000000000001
+        ],
+        "cycles": 12,
+        "physics_sample_ms": 1,
+        "command_sample_ms": 5
+      },
+      "max_tilt_including_startup_deg": 5.488386479195246
+    }
+  ],
+  "mixed": [
+    {
+      "kind": "constant",
+      "start": [
+        1,
+        1,
+        0
+      ],
+      "end": [
+        1,
+        1,
+        0
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.097200989207152,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        1,
+        -1,
+        0
+      ],
+      "end": [
+        1,
+        -1,
+        0
+      ],
+      "first_right": true,
+      "max_tilt_deg": 4.53175529561651,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        -1,
+        1,
+        0
+      ],
+      "end": [
+        -1,
+        1,
+        0
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.60301920389638,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        -1,
+        -1,
+        0
+      ],
+      "end": [
+        -1,
+        -1,
+        0
+      ],
+      "first_right": true,
+      "max_tilt_deg": 5.022086698420057,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        1,
+        0,
+        1
+      ],
+      "end": [
+        1,
+        0,
+        1
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.272361017546619,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        1,
+        0,
+        -1
+      ],
+      "end": [
+        1,
+        0,
+        -1
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.528429818351925,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        0,
+        1,
+        1
+      ],
+      "end": [
+        0,
+        1,
+        1
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.170125306425067,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        0,
+        1,
+        -1
+      ],
+      "end": [
+        0,
+        1,
+        -1
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.459144252699729,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        0,
+        -1,
+        1
+      ],
+      "end": [
+        0,
+        -1,
+        1
+      ],
+      "first_right": true,
+      "max_tilt_deg": 5.461989615890314,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        0,
+        -1,
+        -1
+      ],
+      "end": [
+        0,
+        -1,
+        -1
+      ],
+      "first_right": true,
+      "max_tilt_deg": 5.304762231153277,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "end": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.6938536362641825,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "constant",
+      "start": [
+        0.3,
+        -0.3,
+        -0.3
+      ],
+      "end": [
+        0.3,
+        -0.3,
+        -0.3
+      ],
+      "first_right": true,
+      "max_tilt_deg": 5.510421639830058,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "transition",
+      "start": [
+        1,
+        0,
+        0
+      ],
+      "end": [
+        0,
+        -1,
+        0
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.884046778143129,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "transition",
+      "start": [
+        0,
+        -1,
+        0
+      ],
+      "end": [
+        1,
+        0,
+        0
+      ],
+      "first_right": true,
+      "max_tilt_deg": 6.00763274899308,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "transition",
+      "start": [
+        0,
+        1,
+        0
+      ],
+      "end": [
+        0,
+        -1,
+        0
+      ],
+      "first_right": false,
+      "max_tilt_deg": 6.0076326363242,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "transition",
+      "start": [
+        0,
+        -1,
+        0
+      ],
+      "end": [
+        0,
+        1,
+        0
+      ],
+      "first_right": true,
+      "max_tilt_deg": 6.00763274899308,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "transition",
+      "start": [
+        0,
+        0,
+        -1
+      ],
+      "end": [
+        0,
+        -1,
+        0
+      ],
+      "first_right": false,
+      "max_tilt_deg": 5.488386479195246,
+      "body_contact": false,
+      "valid": true
+    },
+    {
+      "kind": "transition",
+      "start": [
+        0,
+        -1,
+        0
+      ],
+      "end": [
+        0,
+        0,
+        -1
+      ],
+      "first_right": true,
+      "max_tilt_deg": 6.00763274899308,
+      "body_contact": false,
+      "valid": true
+    }
+  ],
+  "height_mode_enabled": false,
+  "tables_sha256": "352e8ba056cc14fa0b0799103a4d751fe4cf25ceacf33862af31795732870da1",
+  "playback_sha256": "6db237d941383ab1feccef7f89daf69bf8c870b76aa79acded9f8a632ac573f4",
+  "inherited_from": "MiniBiped_Controller_AP2",
+  "scope": "Identical walking angle tables and ControllerPlayback.h; simulation results inherited from AP2."
+}
