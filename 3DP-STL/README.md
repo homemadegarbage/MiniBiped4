@@ -49,6 +49,8 @@ Connect the motors to the control board as follows. Left and right refer to the 
 
 Use four 3D printed spacers (`spacer.stl`) to mount the control board. Refer to the following photos for the mounting arrangement and cable routing.
 
+**Battery:** [KYPOM K6 3S 11.1V 360mAh 35C LiPo Battery (Amazon)](https://link.amazon/B00keXqZz)
+
 | Top view | Rear view |
 | :---: | :---: |
 | <img src="images/top.webp" alt="Top view of the control board" width="400"> | <img src="images/rear.webp" alt="Rear view showing the battery mounting" width="400"> |
