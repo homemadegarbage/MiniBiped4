@@ -6,6 +6,12 @@ The robot uses two MD-300-150 three-axis motor units, providing six actuated joi
 
 <img src="3DP-STL/images/overview.webp" alt="Mini Biped 4 robot" width="600">
 
+> [!WARNING]
+> Uploading this Arduino sketch will overwrite the original Mini Pupper 4 firmware.
+> The official Mini Pupper 4 app will no longer work with this custom firmware.
+> Currently, a method to restore the original firmware has not been confirmed.
+> Please proceed at your own risk.
+
 ## Features
 
 - Six actuated joints (three per leg)
